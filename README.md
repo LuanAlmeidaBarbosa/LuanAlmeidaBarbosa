@@ -6,7 +6,7 @@ I lead the development of computer vision systems for railway inspection at **MR
 
 I’m pursuing an **M.Sc. in Automation and Systems Engineering at CEFET-MG**, focusing on industrial IoT and embedded systems.
 
-Based in Juiz de Fora, Brazil · Open to international remote roles · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/)
+Based in Juiz de Fora, Brazil · Open to international remote roles · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes CV (CNPq)](https://lattes.cnpq.br/0947312687145366)
 
 ## Selected engineering projects
 
