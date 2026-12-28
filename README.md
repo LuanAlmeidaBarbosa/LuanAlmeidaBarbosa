@@ -6,7 +6,7 @@ As an Innovation Management Analyst at **MRS Logística**, I lead the technical 
 
 I’ve worked in engineering and R&D since 2018. At **DEODE Energia**, I developed electronic circuits, firmware and monitoring software for the power sector.
 
-I completed graduate coursework in **Automation and Systems** as a non-degree student (*aluno especial*) at CEFET-MG, now UFCI/MG. My research interests include industrial IoT, embedded systems, edge AI and medical image analysis.
+In 2026, I completed graduate coursework in **Automation and Systems** at the Leopoldina campus of CEFET-MG, now UFCI/MG. My research interests include industrial IoT, embedded systems, edge AI and medical image analysis.
 
 I’m studying Computer Science at Cruzeiro do Sul and pursuing an MBA in Leadership, Innovation and Management 4.0 at PUCRS (expected December 2027).
 
