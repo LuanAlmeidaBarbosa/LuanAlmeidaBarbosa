@@ -2,23 +2,26 @@
 
 **Mechatronics Engineer | Computer Vision & Industrial AI | Edge AI & IIoT**
 
-I lead the development of computer vision systems for railway inspection at **MRS Logística**, working with Python and OpenCV. I have nearly nine years of engineering and R&D experience, including six years at **DEODE** developing embedded sensors and predictive models for the energy sector.
+I design computer vision systems for railway inspection at **MRS Logística** in Brazil. I work with field and engineering teams to connect cameras, industrial sensors and embedded devices to cloud services. I develop and evaluate algorithms in Python and OpenCV.
 
-I’m pursuing an **M.Sc. in Automation and Systems Engineering at CEFET-MG**, focusing on industrial IoT and embedded systems.
+I’ve worked in engineering and R&D since 2018. At **DEODE Energia**, I developed electronic circuits, firmware and monitoring software for the power sector.
 
-Based in Juiz de Fora, Brazil · Open to international remote roles · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes CV (CNPq)](https://lattes.cnpq.br/0947312687145366)
+I’m pursuing a **professional master’s in Automation and Systems at UFCI/MG** (formerly CEFET-MG), with a focus on industrial IoT and embedded systems.
 
-## Selected engineering projects
+Juiz de Fora, Brazil · Open to remote work from Brazil · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes](https://lattes.cnpq.br/0947312687145366) · [ORCID](https://orcid.org/0009-0006-9342-9675)
 
-- **Railway inspection and monitoring** · At MRS, I work on object detection and classification at the edge. I also investigate gaps in image delivery by comparing camera events with location and connectivity data. The implementation is proprietary.
-- **[PGEeX](https://www.passandoaguardadoenem.com.br/) and Raio-X do ENEM** · I build study tools for Brazil’s national university entrance exam. My Python study uses public INEP data to estimate scores from correct-answer counts. I leave out one exam year at a time to measure how well the estimates generalize.
+## Selected projects
+
+- **Surface inspection** · I calibrated a Python and OpenCV detector on 60 synthetic images. On a separate synthetic test set it flagged 50 of 60 defective images and raised no false alarms on 60 clean images.
+- **Dental X-ray classification** · For my 2023 undergraduate thesis, I used logistic regression in scikit-learn to distinguish two labels, resin and prosthesis. I’m revisiting the evaluation to examine how splitting images after augmentation can affect results.
+- **[Raio-X do ENEM](https://github.com/LuanAlmeidaBarbosa/raio-x-enem)** · I analyzed 96.3 million scores from 2018 to 2025 for [PGEeX](https://passandoaguardadoenem.com.br/). I held out one year at a time to evaluate the estimates.
 - **Channel Lab** · My Python and SQLite prototype compares YouTube video views over matching time windows and flags small samples.
 
 ## Technical stack
 
 | Area | Tools and methods |
 | --- | --- |
-| Computer vision | Python, OpenCV, deep learning, object detection and classification |
+| Computer vision | Python, OpenCV, scikit-learn, deep learning, object detection and classification |
 | Embedded systems and IIoT | C/C++, smart sensors, edge inference, telemetry, AWS IoT |
 | Data | SQL, PostgreSQL, SQLite, Databricks, MATLAB |
 | Cloud and delivery | Azure Container Registry, App Service, Key Vault, GitHub Actions, Vercel |
