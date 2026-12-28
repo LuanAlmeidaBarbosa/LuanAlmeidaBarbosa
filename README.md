@@ -2,11 +2,13 @@
 
 **Mechatronics Engineer | Computer Vision & Industrial AI | Edge AI & IIoT**
 
-I design computer vision systems for railway inspection at **MRS Logística** in Brazil. I work with field and engineering teams to connect cameras, industrial sensors and embedded devices to cloud services. I develop and evaluate algorithms in Python and OpenCV.
+As an Innovation Management Analyst at **MRS Logística**, I lead the technical design of computer vision systems for railway inspection in Brazil. I work with field and engineering teams to connect industrial cameras and sensors to embedded devices and cloud services. I develop and evaluate algorithms in Python and OpenCV.
 
 I’ve worked in engineering and R&D since 2018. At **DEODE Energia**, I developed electronic circuits, firmware and monitoring software for the power sector.
 
-I’m pursuing a **professional master’s in Automation and Systems at UFCI/MG** (formerly CEFET-MG), with a focus on industrial IoT and embedded systems.
+I completed graduate coursework in **Automation and Systems** as a non-degree student (*aluno especial*) at CEFET-MG, now UFCI/MG. My research interests include industrial IoT, embedded systems, edge AI and medical image analysis.
+
+I’m studying Computer Science at Cruzeiro do Sul and pursuing an MBA in Leadership, Innovation and Management 4.0 at PUCRS (expected December 2027).
 
 Juiz de Fora, Brazil · Open to remote work from Brazil · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes](https://lattes.cnpq.br/0947312687145366) · [ORCID](https://orcid.org/0009-0006-9342-9675)
 
