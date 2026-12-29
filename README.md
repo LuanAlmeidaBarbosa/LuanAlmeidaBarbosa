@@ -4,17 +4,18 @@
 
 As an Innovation Management Analyst at **MRS Logística**, I lead the technical design of computer vision systems for railway inspection in Brazil. I work with field and engineering teams to connect industrial cameras and sensors to embedded devices and cloud services. I develop and evaluate algorithms in Python and OpenCV.
 
-I’ve worked in engineering and R&D since 2018. At **DEODE Energia**, I developed electronic circuits, firmware and monitoring software for the power sector.
+I’ve worked in engineering and R&D since 2018. At **DEODE Energia**, I progressed from R&D intern to technical assistant, then to junior and mid-level R&D analyst. I designed electronic circuits and developed firmware and monitoring software for the power sector.
 
-In 2026, I completed graduate coursework in **Automation and Systems** at the Leopoldina campus of CEFET-MG, now UFCI/MG. My research interests include industrial IoT, embedded systems, edge AI and medical image analysis.
+I earned my degree in Mechatronics Engineering from IF Sudeste MG in February 2023. In 2026, I completed master’s coursework in **Automation and Systems** at UFCI/MG (formerly CEFET-MG), Leopoldina campus. Regular admission is pending. My research interests include industrial IoT, embedded systems, edge AI and medical image analysis.
 
-I’m studying Computer Science at Cruzeiro do Sul and pursuing an MBA in Leadership, Innovation and Management 4.0 at PUCRS (expected December 2027).
+I started studying Computer Science at Cruzeiro do Sul in 2022 and resumed my studies in October 2026. I’m also pursuing an MBA in Leadership, Innovation and Management 4.0 at PUCRS (expected December 2027).
 
 Juiz de Fora, Brazil · Open to remote work from Brazil · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes](https://lattes.cnpq.br/0947312687145366) · [ORCID](https://orcid.org/0009-0006-9342-9675)
 
 ## Selected projects
 
 - **Surface inspection** · I calibrated a Python and OpenCV detector on 60 synthetic images. On a separate synthetic test set it flagged 50 of 60 defective images and raised no false alarms on 60 clean images.
+- **DIALux automation** · I developed and sold a Python tool used by two Brazilian energy service companies (ESCOs). It transfers spreadsheet and field survey data into DIALux so analysts spend less time on manual entry and can prepare PROPEE reports faster.
 - **Dental X-ray classification** · For my 2023 undergraduate thesis, I used logistic regression in scikit-learn to distinguish two labels, resin and prosthesis. I’m revisiting the evaluation to examine how splitting images after augmentation can affect results.
 - **[Raio-X do ENEM](https://github.com/LuanAlmeidaBarbosa/raio-x-enem)** · I analyzed 96.3 million scores from 2018 to 2025 for [PGEeX](https://passandoaguardadoenem.com.br/). I held out one year at a time to evaluate the estimates.
 - **Channel Lab** · My Python and SQLite prototype compares YouTube video views over matching time windows and flags small samples.
