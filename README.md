@@ -10,7 +10,7 @@ I earned my degree in Mechatronics Engineering from IF Sudeste MG in February 20
 
 I started studying Computer Science at Cruzeiro do Sul in 2022 and resumed my studies in October 2026. I’m also pursuing an MBA in Leadership, Innovation and Management 4.0 at PUCRS (expected December 2027).
 
-Juiz de Fora, Brazil · Open to remote work from Brazil · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes](https://lattes.cnpq.br/0947312687145366) · [ORCID](https://orcid.org/0009-0006-9342-9675)
+Juiz de Fora, Brazil · Open to remote work from Brazil · [LinkedIn](https://www.linkedin.com/in/luanalmeidabarbosa/) · [Lattes](https://lattes.cnpq.br/0947312687145366) · [ORCID](https://orcid.org/0009-0006-9342-9675) · [Substack](https://substack.com/@luanalmeidabarbosa)
 
 ## Selected projects
 
